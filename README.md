@@ -3,7 +3,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Jatin+Pathak+%F0%9F%91%8B;Backend+%26+Full+Stack+Developer;Exploring+AI%2C+GenAI+%26+Cloud;Building+Secure+and+Scalable+Systems" />
 
-<h3>Backend Developer | Full Stack Developer | AI & Cloud Enthusiast</h3>
+<h3>Backend Developer | Full Stack Developer | AI & Cloud</h3>
 
 <a href="https://www.linkedin.com/in/jatin-pathak-18089b286/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
