@@ -21,10 +21,9 @@
 
 ## 👨‍💻 About Me
 
-I'm an Electronics & Telecommunication Engineering student at **Thakur College of Engineering & Technology (TCET), Mumbai**.
+I'm an Electronics & Telecommunication Engineering student at **TCET, Mumbai**.
 
-- 🎓 Pursuing B.E. in Electronics & Telecommunication Engineering
-- 📅 Expected Graduation: 2027
+- 🎓 Pursuing B.E. in Electronics & Telecommunication Engineering  ( 2023 - 2027 )
 - 💻 Interested in Backend and Full Stack Development
 - 🤖 Exploring AI, Generative AI, LLMs and RAG
 - ☁️ Learning Cloud technologies and DevOps
@@ -78,18 +77,6 @@ I'm an Electronics & Telecommunication Engineering student at **Thakur College o
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jatin06-celll&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" />
 
 </div>
-
----
-
-## 🎓 Education
-
-**Thakur College of Engineering & Technology (TCET)**
-
-B.E. in Electronics & Telecommunication Engineering
-
-📍 Mumbai, India
-
-📅 2023 – 2027
 
 ---
 
