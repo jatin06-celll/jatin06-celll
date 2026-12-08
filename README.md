@@ -1,109 +1,164 @@
 
+<!-- ================= HEADER ================= -->
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Jatin+Pathak+%F0%9F%91%8B;Backend+%26+Full+Stack+Developer;Exploring+AI%2C+GenAI+%26+Cloud;Building+Secure+and+Scalable+Systems" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,50:172554,100:0f766e&height=105&section=header&text=JATIN%20PATHAK&fontSize=26&fontColor=ffffff&fontAlignY=43&desc=ENGINEERING%20%7C%20SOFTWARE%20%7C%20INTELLIGENCE&descSize=10&descAlignY=70&animation=fadeIn" />
 
-<h3>Backend Developer | Full Stack Developer | AI & Cloud</h3>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Backend+Engineering+%2F%2F+Full+Stack;Exploring+AI+%26+Generative+Systems;Learning.+Building.+Experimenting." />
+
+<br/>
 
 <a href="https://www.linkedin.com/in/jatin-pathak-18089b286/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8" />
 </a>
 <a href="https://portfolio-phi-five-fafq1u8g6h.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=About.me&logoColor=white" />
+<img src="https://img.shields.io/badge/PORTFOLIO-0F172A?style=flat-square&logo=vercel&logoColor=38BDF8" />
 </a>
 <a href="mailto:jatinpathak7400@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/EMAIL-0F172A?style=flat-square&logo=gmail&logoColor=38BDF8" />
 </a>
 
 </div>
 
+<br/>
+
+<!-- ================= INTRODUCTION ================= -->
+
+<table width="100%">
+<tr>
+<td width="65%" valign="top">
+
+### 01 / THE DEVELOPER
+
+I'm Jatin, an Electronics & Telecommunication Engineering student interested in building software systems that solve practical problems.
+
+My interests sit at the intersection of **Backend Engineering, Full Stack Development, Artificial Intelligence and Cloud Technologies.**
+
+I enjoy understanding how systems work behind the interface — from APIs and databases to infrastructure and intelligent applications.
+
+</td>
+<td width="35%" valign="top">
+
+### 02 / QUICK INFO
+
+```yaml
+name: Jatin Pathak
+location: Mumbai, India
+college: TCET
+degree: B.E. E&TC
+graduation: 2027
+focus:
+  - Backend
+  - Full Stack
+  - AI / GenAI
+  - Cloud
+```
+
+</td>
+</tr>
+</table>
+
 ---
 
-## 👨‍💻 About Me
+<!-- ================= TECHNICAL ECOSYSTEM ================= -->
 
-I'm an Electronics & Telecommunication Engineering student at **Thakur College of Engineering & Technology (TCET), Mumbai**.
+## 03 / Technical Ecosystem
 
-- 🎓 B.E. in Electronics & Telecommunication Engineering (2023–2027)
-- 💻 Interested in Backend and Full Stack Development
-- 🤖 Exploring AI, Generative AI, LLMs and RAG
-- ☁️ Learning Cloud technologies and DevOps
-- 🔐 Interested in Cybersecurity and secure application development
-- ⚡ Passionate about building practical and scalable applications
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
----
+### `01` Programming
 
-## 🛠️ Tech Stack
+<img src="https://skillicons.dev/icons?i=cpp,js,ts,python&theme=dark" />
 
-### 💻 Development Stack
+**C++ · JavaScript · TypeScript · Python**
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,js,ts,python,html,css,tailwind,react,nodejs,express,fastapi,mongodb,postgres,mysql&perline=7" />
-</p>
+### `02` Web Engineering
 
-### 🤖 AI / Generative AI
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nodejs,express,fastapi&theme=dark" />
 
-<p align="center">
-<img src="https://img.shields.io/badge/LLMs-412991?style=flat-square" />
-<img src="https://img.shields.io/badge/RAG-0078D4?style=flat-square" />
+**HTML · CSS · Tailwind · React · Node.js · Express · FastAPI**
+
+### `03` Data Layer
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql&theme=dark" />
+
+**MongoDB · PostgreSQL · MySQL**
+
+</td>
+<td width="50%" valign="top">
+
+### `04` AI / Intelligence
+
+<img src="https://img.shields.io/badge/LLMs-1E293B?style=flat-square" />
+<img src="https://img.shields.io/badge/RAG-1E293B?style=flat-square" />
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain" />
-<img src="https://img.shields.io/badge/Prompt_Engineering-8A2BE2?style=flat-square" />
-<img src="https://img.shields.io/badge/Tool_Calling-555555?style=flat-square" />
-</p>
 
-### ☁️ Cloud & DevOps
+- Large Language Models
+- Retrieval-Augmented Generation
+- Prompt Engineering
+- Tool Calling
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions" />
-</p>
+### `05` Cloud Infrastructure
 
-### 🔧 Developer Tools
+<img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions&theme=dark" />
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
+**AWS · Azure · Docker · GitHub Actions**
+
+### `06` Developer Environment
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
+
+**Git · GitHub · VS Code · Postman**
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🌐 Most Used Languages
+<!-- ================= LANGUAGE DISTRIBUTION ================= -->
+
+## 🌐 Code Distribution
 
 <div align="center">
 
-<a href="https://github.com/jatin06-celll">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=jatin06-celll&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
-</a>
+<img width="280" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=jatin06-celll&layout=compact&theme=tokyonight&hide_border=true&langs_count=5&card_width=280" alt="Most Used Languages" />
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+<!-- ================= FOOTER ================= -->
 
 <div align="center">
 
 <a href="https://github.com/jatin06-celll">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-View_Profile-111827?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/jatin-pathak-18089b286/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <a href="https://portfolio-phi-five-fafq1u8g6h.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Website-00C7B7?style=for-the-badge&logo=About.me&logoColor=white" />
+<img src="https://img.shields.io/badge/PORTFOLIO-Explore-0F766E?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 <a href="mailto:jatinpathak7400@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/EMAIL-Say_Hello-334155?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-</div>
+<br/><br/>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f766e,50:172554,100:101827&height=3&section=footer" />
 
-<div align="center">
+<br/>
 
-### 💡 Building today. Scaling tomorrow.
-
-**Thanks for visiting my profile!** ⭐
+**Engineering ideas into reality.**
 
 </div>
