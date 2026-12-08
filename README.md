@@ -137,28 +137,32 @@ focus:
 
 <div align="center">
 
-<a href="https://github.com/jatin06-celll">
-<img src="https://img.shields.io/badge/GITHUB-View_Profile-111827?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+## FIND ME ONLINE
 
-<a href="https://www.linkedin.com/in/jatin-pathak-18089b286/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<p>
+  <a href="https://github.com/jatin06-celll">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/jatin-pathak-18089b286/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://portfolio-phi-five-fafq1u8g6h.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0F766E?style=flat-square&logo=vercel&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="mailto:jatinpathak7400@gmail.com">
+    <img src="https://img.shields.io/badge/Email-334155?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-<a href="https://portfolio-phi-five-fafq1u8g6h.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-Explore-0F766E?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-
-<a href="mailto:jatinpathak7400@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Say_Hello-334155?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
+<br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f766e,50:172554,100:101827&height=3&section=footer" />
 
 <br/>
 
-**Engineering ideas into reality.**
+<sub>Engineering ideas into reality.</sub>
 
 </div>
